@@ -10,7 +10,7 @@ import java.time.Duration;
 
 public class WebDriverFactory {
 
-    public static final String BASE_URL = "https://education-services.ru";
+    public static final String BASE_URL = "https://stellarburgers.education-services.ru/";
 
     public static WebDriver createDriver() {
         String browser = System.getProperty("browser", "chrome").toLowerCase();
